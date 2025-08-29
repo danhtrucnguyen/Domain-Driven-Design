@@ -1,0 +1,15 @@
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Catalog\bin\Debug\net8.0\DddEcomDemo.Catalog.deps.json
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Catalog\bin\Debug\net8.0\DddEcomDemo.Catalog.dll
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Catalog\bin\Debug\net8.0\DddEcomDemo.Catalog.pdb
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Catalog\bin\Debug\net8.0\DddEcomDemo.SharedKernel.dll
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Catalog\bin\Debug\net8.0\DddEcomDemo.SharedKernel.pdb
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Catalog\obj\Debug\net8.0\DddEcomDemo.Catalog.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Catalog\obj\Debug\net8.0\DddEcomDemo.Catalog.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Catalog\obj\Debug\net8.0\DddEcomDemo.Catalog.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Catalog\obj\Debug\net8.0\DddEcomDemo.Catalog.AssemblyInfo.cs
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Catalog\obj\Debug\net8.0\DddEcomDemo.Catalog.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Catalog\obj\Debug\net8.0\DddEcomD.0BD67C49.Up2Date
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Catalog\obj\Debug\net8.0\DddEcomDemo.Catalog.dll
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Catalog\obj\Debug\net8.0\refint\DddEcomDemo.Catalog.dll
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Catalog\obj\Debug\net8.0\DddEcomDemo.Catalog.pdb
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Catalog\obj\Debug\net8.0\ref\DddEcomDemo.Catalog.dll

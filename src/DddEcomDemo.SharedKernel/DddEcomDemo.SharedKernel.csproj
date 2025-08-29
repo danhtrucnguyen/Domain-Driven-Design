@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>DddEcomDemo.SharedKernel</AssemblyName>
+    <RootNamespace>DddEcomDemo.SharedKernel</RootNamespace>
+  </PropertyGroup>
+</Project>

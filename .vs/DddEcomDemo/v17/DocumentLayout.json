@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7B61C18-4DE1-4B4C-896A-AE4BA8D47149}|src\\DddEcomDemo.Api\\DddEcomDemo.Api.csproj|c:\\users\\admin\\source\\repos\\dddecomdemo\\dddecomdemo\\src\\dddecomdemo.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7B61C18-4DE1-4B4C-896A-AE4BA8D47149}|src\\DddEcomDemo.Api\\DddEcomDemo.Api.csproj|solutionrelative:src\\dddecomdemo.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7B61C18-4DE1-4B4C-896A-AE4BA8D47149}|src\\DddEcomDemo.Api\\DddEcomDemo.Api.csproj|c:\\users\\admin\\source\\repos\\dddecomdemo\\dddecomdemo\\src\\dddecomdemo.api\\controllers\\infocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7B61C18-4DE1-4B4C-896A-AE4BA8D47149}|src\\DddEcomDemo.Api\\DddEcomDemo.Api.csproj|solutionrelative:src\\dddecomdemo.api\\controllers\\infocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7B61C18-4DE1-4B4C-896A-AE4BA8D47149}|src\\DddEcomDemo.Api\\DddEcomDemo.Api.csproj|c:\\users\\admin\\source\\repos\\dddecomdemo\\dddecomdemo\\src\\dddecomdemo.api\\controllers\\catalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7B61C18-4DE1-4B4C-896A-AE4BA8D47149}|src\\DddEcomDemo.Api\\DddEcomDemo.Api.csproj|solutionrelative:src\\dddecomdemo.api\\controllers\\catalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7B61C18-4DE1-4B4C-896A-AE4BA8D47149}|src\\DddEcomDemo.Api\\DddEcomDemo.Api.csproj|c:\\users\\admin\\source\\repos\\dddecomdemo\\dddecomdemo\\src\\dddecomdemo.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7B61C18-4DE1-4B4C-896A-AE4BA8D47149}|src\\DddEcomDemo.Api\\DddEcomDemo.Api.csproj|solutionrelative:src\\dddecomdemo.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7B61C18-4DE1-4B4C-896A-AE4BA8D47149}|src\\DddEcomDemo.Api\\DddEcomDemo.Api.csproj|c:\\users\\admin\\source\\repos\\dddecomdemo\\dddecomdemo\\src\\dddecomdemo.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7B61C18-4DE1-4B4C-896A-AE4BA8D47149}|src\\DddEcomDemo.Api\\DddEcomDemo.Api.csproj|solutionrelative:src\\dddecomdemo.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BEBF18B-32CF-4302-B5DD-1F28A578E2C0}|src\\DddEcomDemo.Notifications\\DddEcomDemo.Notifications.csproj|c:\\users\\admin\\source\\repos\\dddecomdemo\\dddecomdemo\\src\\dddecomdemo.notifications\\handlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BEBF18B-32CF-4302-B5DD-1F28A578E2C0}|src\\DddEcomDemo.Notifications\\DddEcomDemo.Notifications.csproj|solutionrelative:src\\dddecomdemo.notifications\\handlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F914A118-4F96-4BC7-A6BF-2D631D59B525}|src\\DddEcomDemo.Sales\\DddEcomDemo.Sales.csproj|c:\\users\\admin\\source\\repos\\dddecomdemo\\dddecomdemo\\src\\dddecomdemo.sales\\salesdomain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F914A118-4F96-4BC7-A6BF-2D631D59B525}|src\\DddEcomDemo.Sales\\DddEcomDemo.Sales.csproj|solutionrelative:src\\dddecomdemo.sales\\salesdomain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D99F3C45-43AE-40CD-8360-463FC2D4C85F}|src\\DddEcomDemo.SharedKernel\\DddEcomDemo.SharedKernel.csproj|c:\\users\\admin\\source\\repos\\dddecomdemo\\dddecomdemo\\src\\dddecomdemo.sharedkernel\\domainevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D99F3C45-43AE-40CD-8360-463FC2D4C85F}|src\\DddEcomDemo.SharedKernel\\DddEcomDemo.SharedKernel.csproj|solutionrelative:src\\dddecomdemo.sharedkernel\\domainevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D99F3C45-43AE-40CD-8360-463FC2D4C85F}|src\\DddEcomDemo.SharedKernel\\DddEcomDemo.SharedKernel.csproj|c:\\users\\admin\\source\\repos\\dddecomdemo\\dddecomdemo\\src\\dddecomdemo.sharedkernel\\money.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D99F3C45-43AE-40CD-8360-463FC2D4C85F}|src\\DddEcomDemo.SharedKernel\\DddEcomDemo.SharedKernel.csproj|solutionrelative:src\\dddecomdemo.sharedkernel\\money.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C48D0F66-45FE-4009-AF4B-0444C12A3009}|src\\DddEcomDemo.Catalog\\DddEcomDemo.Catalog.csproj|c:\\users\\admin\\source\\repos\\dddecomdemo\\dddecomdemo\\src\\dddecomdemo.catalog\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C48D0F66-45FE-4009-AF4B-0444C12A3009}|src\\DddEcomDemo.Catalog\\DddEcomDemo.Catalog.csproj|solutionrelative:src\\dddecomdemo.catalog\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.Catalog\\Product.cs",
+              "RelativeDocumentMoniker": "src\\DddEcomDemo.Catalog\\Product.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.Catalog\\Product.cs",
+              "RelativeToolTip": "src\\DddEcomDemo.Catalog\\Product.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:22:59.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.Api\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "src\\DddEcomDemo.Api\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.Api\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "src\\DddEcomDemo.Api\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:22:44.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InfoController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.Api\\Controllers\\InfoController.cs",
+              "RelativeDocumentMoniker": "src\\DddEcomDemo.Api\\Controllers\\InfoController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.Api\\Controllers\\InfoController.cs",
+              "RelativeToolTip": "src\\DddEcomDemo.Api\\Controllers\\InfoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:22:35.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CatalogController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.Api\\Controllers\\CatalogController.cs",
+              "RelativeDocumentMoniker": "src\\DddEcomDemo.Api\\Controllers\\CatalogController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.Api\\Controllers\\CatalogController.cs",
+              "RelativeToolTip": "src\\DddEcomDemo.Api\\Controllers\\CatalogController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:22:32.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\DddEcomDemo.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.Api\\Program.cs",
+              "RelativeToolTip": "src\\DddEcomDemo.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:22:24.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\DddEcomDemo.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\DddEcomDemo.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-29T08:12:39.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Money.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.SharedKernel\\Money.cs",
+              "RelativeDocumentMoniker": "src\\DddEcomDemo.SharedKernel\\Money.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.SharedKernel\\Money.cs",
+              "RelativeToolTip": "src\\DddEcomDemo.SharedKernel\\Money.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:11:05.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DomainEvents.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.SharedKernel\\DomainEvents.cs",
+              "RelativeDocumentMoniker": "src\\DddEcomDemo.SharedKernel\\DomainEvents.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.SharedKernel\\DomainEvents.cs",
+              "RelativeToolTip": "src\\DddEcomDemo.SharedKernel\\DomainEvents.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:10:28.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SalesDomain.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.Sales\\SalesDomain.cs",
+              "RelativeDocumentMoniker": "src\\DddEcomDemo.Sales\\SalesDomain.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.Sales\\SalesDomain.cs",
+              "RelativeToolTip": "src\\DddEcomDemo.Sales\\SalesDomain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:10:07.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Handlers.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.Notifications\\Handlers.cs",
+              "RelativeDocumentMoniker": "src\\DddEcomDemo.Notifications\\Handlers.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\DddEcomDemo\\DddEcomDemo\\src\\DddEcomDemo.Notifications\\Handlers.cs",
+              "RelativeToolTip": "src\\DddEcomDemo.Notifications\\Handlers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T08:10:03.213Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

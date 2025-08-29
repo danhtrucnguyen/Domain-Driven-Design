@@ -1,0 +1,92 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "DddEcomDemo.Api/1.0.0": {
+        "dependencies": {
+          "DddEcomDemo.Catalog": "1.0.0",
+          "DddEcomDemo.Notifications": "1.0.0",
+          "DddEcomDemo.Sales": "1.0.0",
+          "DddEcomDemo.SharedKernel": "1.0.0"
+        },
+        "runtime": {
+          "DddEcomDemo.Api.dll": {}
+        }
+      },
+      "DddEcomDemo.Catalog/1.0.0": {
+        "dependencies": {
+          "DddEcomDemo.SharedKernel": "1.0.0"
+        },
+        "runtime": {
+          "DddEcomDemo.Catalog.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "DddEcomDemo.Notifications/1.0.0": {
+        "dependencies": {
+          "DddEcomDemo.Sales": "1.0.0",
+          "DddEcomDemo.SharedKernel": "1.0.0"
+        },
+        "runtime": {
+          "DddEcomDemo.Notifications.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "DddEcomDemo.Sales/1.0.0": {
+        "dependencies": {
+          "DddEcomDemo.Catalog": "1.0.0",
+          "DddEcomDemo.SharedKernel": "1.0.0"
+        },
+        "runtime": {
+          "DddEcomDemo.Sales.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "DddEcomDemo.SharedKernel/1.0.0": {
+        "runtime": {
+          "DddEcomDemo.SharedKernel.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DddEcomDemo.Api/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DddEcomDemo.Catalog/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DddEcomDemo.Notifications/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DddEcomDemo.Sales/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DddEcomDemo.SharedKernel/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

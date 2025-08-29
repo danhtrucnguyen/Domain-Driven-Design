@@ -1,0 +1,11 @@
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.SharedKernel\bin\Debug\net8.0\DddEcomDemo.SharedKernel.deps.json
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.SharedKernel\bin\Debug\net8.0\DddEcomDemo.SharedKernel.dll
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.SharedKernel\bin\Debug\net8.0\DddEcomDemo.SharedKernel.pdb
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.SharedKernel\obj\Debug\net8.0\DddEcomDemo.SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.SharedKernel\obj\Debug\net8.0\DddEcomDemo.SharedKernel.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.SharedKernel\obj\Debug\net8.0\DddEcomDemo.SharedKernel.AssemblyInfo.cs
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.SharedKernel\obj\Debug\net8.0\DddEcomDemo.SharedKernel.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.SharedKernel\obj\Debug\net8.0\DddEcomDemo.SharedKernel.dll
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.SharedKernel\obj\Debug\net8.0\refint\DddEcomDemo.SharedKernel.dll
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.SharedKernel\obj\Debug\net8.0\DddEcomDemo.SharedKernel.pdb
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.SharedKernel\obj\Debug\net8.0\ref\DddEcomDemo.SharedKernel.dll

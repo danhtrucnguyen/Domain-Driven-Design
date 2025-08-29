@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <AssemblyName>DddEcomDemo.Api</AssemblyName>
+    <RootNamespace>DddEcomDemo.Api</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DddEcomDemo.SharedKernel\DddEcomDemo.SharedKernel.csproj" />
+    <ProjectReference Include="..\DddEcomDemo.Catalog\DddEcomDemo.Catalog.csproj" />
+    <ProjectReference Include="..\DddEcomDemo.Sales\DddEcomDemo.Sales.csproj" />
+    <ProjectReference Include="..\DddEcomDemo.Notifications\DddEcomDemo.Notifications.csproj" />
+  </ItemGroup>
+</Project>

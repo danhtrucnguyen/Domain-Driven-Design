@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>DddEcomDemo.Sales</AssemblyName>
+    <RootNamespace>DddEcomDemo.Sales</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DddEcomDemo.SharedKernel\DddEcomDemo.SharedKernel.csproj" />
+    <ProjectReference Include="..\DddEcomDemo.Catalog\DddEcomDemo.Catalog.csproj" />
+  </ItemGroup>
+</Project>

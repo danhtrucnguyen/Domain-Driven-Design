@@ -1,0 +1,17 @@
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Sales\bin\Debug\net8.0\DddEcomDemo.Sales.deps.json
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Sales\bin\Debug\net8.0\DddEcomDemo.Sales.dll
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Sales\bin\Debug\net8.0\DddEcomDemo.Sales.pdb
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Sales\bin\Debug\net8.0\DddEcomDemo.Catalog.dll
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Sales\bin\Debug\net8.0\DddEcomDemo.SharedKernel.dll
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Sales\bin\Debug\net8.0\DddEcomDemo.SharedKernel.pdb
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Sales\bin\Debug\net8.0\DddEcomDemo.Catalog.pdb
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Sales\obj\Debug\net8.0\DddEcomDemo.Sales.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Sales\obj\Debug\net8.0\DddEcomDemo.Sales.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Sales\obj\Debug\net8.0\DddEcomDemo.Sales.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Sales\obj\Debug\net8.0\DddEcomDemo.Sales.AssemblyInfo.cs
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Sales\obj\Debug\net8.0\DddEcomDemo.Sales.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Sales\obj\Debug\net8.0\DddEcomD.E85D0B90.Up2Date
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Sales\obj\Debug\net8.0\DddEcomDemo.Sales.dll
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Sales\obj\Debug\net8.0\refint\DddEcomDemo.Sales.dll
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Sales\obj\Debug\net8.0\DddEcomDemo.Sales.pdb
+C:\Users\Admin\source\repos\DddEcomDemo\DddEcomDemo\src\DddEcomDemo.Sales\obj\Debug\net8.0\ref\DddEcomDemo.Sales.dll
